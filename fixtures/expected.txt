@@ -1,0 +1,3 @@
+claim=CLAIM-A machine=expired parts=covered labour=review evidence=REPAIR-B
+claim=CLAIM-B machine=expired parts=review labour=review evidence=unverified-installation
+claim=CLAIM-C machine=expired parts=expired labour=review evidence=REPAIR-B

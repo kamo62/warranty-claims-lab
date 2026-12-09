@@ -1,0 +1,5 @@
+{
+  "note": "Original, abbreviated example for the installedBaseAssets collection",
+  "items": [{"AssetId": 101, "SerialNumber": "ASSET-A"}],
+  "count": 1, "hasMore": false, "limit": 25, "offset": 0
+}
